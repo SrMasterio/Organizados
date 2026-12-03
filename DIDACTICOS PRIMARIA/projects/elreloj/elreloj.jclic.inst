@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="El reloj. Interpretación de las horas del reloj" authors="Belén Gómez Flores" folder="elreloj">
+ <file src="elreloj.jclic.zip" />
+ <file src="elreloj.jclic.inst" />
+ <shortcut project="elreloj.jclic.zip" text="El reloj" description="" icon="" />
+</JClicInstall>
+

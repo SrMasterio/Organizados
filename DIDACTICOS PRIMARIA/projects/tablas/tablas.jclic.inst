@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Las tablas de multiplicar - 1" authors="Juan José Mateo Molina" folder="tablas">
+ <file src="tablas.jclic.zip" />
+ <file src="tablas.jclic.inst" />
+ <file src="tablas.ico.gif" />
+ <shortcut project="tablas.jclic.zip" text="Las tablas de multiplicar-1" description="" icon="tablas.ico.gif" />
+</JClicInstall>
+

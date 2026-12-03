@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Los números romanos" authors="Salvador Rosa Bernejo, Antonio Palazón Sánchez, José Carlos Padilla García, Almudena Lorente González, Esther Rosario Choque Sarzuri" folder="n_roma">
+ <file src="n_roma.jclic.zip" />
+ <file src="n_roma.jclic.inst" />
+ <shortcut project="n_roma.jclic.zip" text="Los números romanos" description="" icon="" />
+</JClicInstall>
+

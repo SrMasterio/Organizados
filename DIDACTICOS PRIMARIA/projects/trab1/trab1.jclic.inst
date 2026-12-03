@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Las sílabas trabadas" authors="Vicente J. Alfonso Repullés" folder="trab1">
+ <file src="trab1.jclic.zip" />
+ <file src="trab1.jclic.inst" />
+ <shortcut project="trab1.jclic.zip" text="Las sílabas trabadas" description="" icon="" />
+</JClicInstall>
+

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Cálculo Mental del 1 al 100 con resolución de problemas" authors="Nancy Michol Silva Rudillo" folder="mental">
+ <file src="mental.jclic.zip" />
+ <file src="mental.jclic.inst" />
+ <file src="sesenta/sesenta.jclic.zip" />
+ <file src="cien/cien.jclic.zip" />
+ <file src="cinco/cinco.jclic.zip" />
+ <file src="cincue/cincue.jclic.zip" />
+ <file src="cuaren/cuaren.jclic.zip" />
+ <file src="noventa/noventa.jclic.zip" />
+ <file src="ochenta/ochenta.jclic.zip" />
+ <file src="quince/quince.jclic.zip" />
+ <file src="1decena/1decena.jclic.zip" />
+ <file src="setenta/setenta.jclic.zip" />
+ <file src="treinta/treinta.jclic.zip" />
+ <file src="veinte/veinte.jclic.zip" />
+ <shortcut project="mental.jclic.zip" text="Mental" description="" icon="" />
+</JClicInstall>
+

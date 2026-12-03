@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Las horas del reloj" authors="Tomás Fernández García" folder="horas">
+ <file src="horas.jclic.inst" />
+ <file src="horas.htm" />
+ <file src="horas.odt" />
+ <file src="horas.pdf" />
+ <file src="otras_horas_2.jclic.zip" />
+ <file src="otras_horas_4.jclic.zip" />
+ <file src="otras_horas_5.jclic.zip" />
+ <file src="y_media_1.jclic.zip" />
+ <file src="y_media_2.jclic.zip" />
+ <file src="y_media_4.jclic.zip" />
+ <file src="enpunto2.jclic.zip" />
+ <file src="enpunto3.jclic.zip" />
+ <file src="historia_del_reloj.jclic.zip" />
+ <file src="mas_menos_cuarto_1.jclic.zip" />
+ <file src="mas_menos_cuarto_2.jclic.zip" />
+ <file src="mas_menos_cuarto_3.jclic.zip" />
+ <file src="mas_menos_cuarto_4.jclic.zip" />
+ <file src="mas_menos_cuarto_5.jclic.zip" />
+ <file src="mas_menos_cuarto_6.jclic.zip" />
+ <file src="otras_horas_1.jclic.zip" />
+ <file src="otras_horas_3.jclic.zip" />
+ <file src="otras_horas_6.jclic.zip" />
+ <file src="y_media_3.jclic.zip" />
+ <file src="enpunto1.jclic.zip" />
+ <file src="enpunto4.jclic.zip" />
+ <file src="horas.jclic.zip" />
+ <shortcut project="horas.jclic.zip" text="Las horas del reloj" description="" icon="" />
+</JClicInstall>
+

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="La madera" authors="Concepción Giovanetti" folder="madera2">
+ <file src="madera2.jclic.zip" />
+ <file src="madera2.jclic.inst" />
+ <shortcut project="madera2.jclic.zip" text="La madera" description="" icon="" />
+</JClicInstall>
+

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Aniclic. Método de lectura" authors="Juan Carlos Rodríguez Lorenzo" folder="aniclic">
+ <file src="aniclic.jclic.zip" />
+ <file src="aniclic.jclic.inst" />
+ <file src="porta1/porta1.jclic.zip" />
+ <file src="porta2/porta2.jclic.zip" />
+ <file src="porta3/porta3.jclic.zip" />
+ <file src="porta4/porta4.jclic.zip" />
+ <shortcut project="aniclic.jclic.zip" text="Aniclic" description="" icon="" />
+</JClicInstall>
+

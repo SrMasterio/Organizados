@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Leo, leo..." authors="Antonio Zambrano Benítez" folder="leo2">
+ <file src="leo2.jclic.zip" />
+ <file src="leo_b.jclic.zip" />
+ <file src="leo_c.jclic.zip" />
+ <file src="leo_ch.jclic.zip" />
+ <file src="leo_d.jclic.zip" />
+ <file src="leo_enye.jclic.zip" />
+ <file src="leo_f.jclic.zip" />
+ <file src="leo_g.jclic.zip" />
+ <file src="leo_h.jclic.zip" />
+ <file src="leo_j.jclic.zip" />
+ <file src="leo_k.jclic.zip" />
+ <file src="leo_l.jclic.zip" />
+ <file src="leo_ll.jclic.zip" />
+ <file src="leo_m.jclic.zip" />
+ <file src="leo_n.jclic.zip" />
+ <file src="leo_p.jclic.zip" />
+ <file src="leo_q.jclic.zip" />
+ <file src="leo_r.jclic.zip" />
+ <file src="leo_s.jclic.zip" />
+ <file src="leo_t.jclic.zip" />
+ <file src="leo_v.jclic.zip" />
+ <file src="leo_x.jclic.zip" />
+ <file src="leo_y.jclic.zip" />
+ <file src="leo_z.jclic.zip" />
+ <file src="leo2.jclic.inst" />
+ <shortcut project="leo2.jclic.zip" text="Leo, leo..." description="" icon="" />
+</JClicInstall>
+

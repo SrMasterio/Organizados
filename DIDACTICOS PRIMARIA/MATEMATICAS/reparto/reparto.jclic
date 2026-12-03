@@ -1,0 +1,1496 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicProject name="reparto" version="0.1.3">
+ <settings>
+  <title>reparto</title>
+  <revision description="created" date="1/10/23" />
+  <descriptors />
+ </settings>
+ <sequence>
+  <item id="start" name="INICIO" />
+  <item name="RESP1" />
+  <item name="RESP2" />
+  <item name="RESP3" />
+  <item name="RESP4" />
+  <item name="COMPLEJA1" />
+  <item name="RESP5" />
+  <item name="RESP6" />
+  <item name="RESP7" />
+  <item name="RESP8" />
+  <item name="RESP9" />
+  <item name="RESP10" />
+  <item name="RESP11" />
+  <item name="RESP12" />
+  <item name="RESP13" />
+  <item name="RESP14" />
+  <item name="RESP15" />
+  <item name="COMPLEJA2" />
+  <item name="DOBLE" />
+  <item name="FIN" />
+ </sequence>
+ <activities>
+  <activity class="@associations.ComplexAssociation" name="COMPLEJA1" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <p>ACOMADA LAS NARANJAS EN CADA BOLSA DE ACUERDO A LAS QUE CORRESPONDAN...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x99FFCC" />
+     </style>
+     <p>ESO ES ASI SE HACE...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="J0143752.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCC99FF" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="naranjassin-resized.jpg" id="primary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">ellipse:0.120261,0.285,0.062745,0.065</shape>
+     <shape comment="1">ellipse:0.189542,0.26,0.058824,0.058333</shape>
+     <shape comment="2">ellipse:0.166013,0.341667,0.054902,0.053333</shape>
+     <shape comment="3">ellipse:0.235294,0.308333,0.052288,0.053333</shape>
+     <shape comment="4">ellipse:0.213072,0.371667,0.071895,0.066667</shape>
+     <shape comment="5">ellipse:0.403922,0.278333,0.052288,0.06</shape>
+     <shape comment="6">ellipse:0.464052,0.236667,0.054902,0.068333</shape>
+     <shape comment="7">ellipse:0.440523,0.323333,0.067974,0.075</shape>
+     <shape comment="8">ellipse:0.518954,0.295,0.060131,0.065</shape>
+     <shape comment="9">ellipse:0.512418,0.37,0.054902,0.053333</shape>
+     <shape comment="10">ellipse:0.708497,0.281667,0.062745,0.061667</shape>
+     <shape comment="11">ellipse:0.779085,0.25,0.057516,0.063333</shape>
+     <shape comment="12">ellipse:0.747712,0.33,0.060131,0.071667</shape>
+     <shape comment="13">ellipse:0.816993,0.296667,0.064052,0.065</shape>
+     <shape comment="14">ellipse:0.811765,0.363333,0.058824,0.058333</shape>
+     <shape comment="15">rectangle:0.27451,0.498333,0.096732,0.08</shape>
+     <shape comment="16">rectangle:0.430065,0.5,0.100654,0.076667</shape>
+     <shape comment="17">rectangle:0.584314,0.501667,0.095425,0.075</shape>
+     <shape comment="18">rectangle:0.40915,0.745,0.100654,0.075</shape>
+    </shaper>
+    <ids>1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 0 3 3</ids>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="cuatro-resized.jpg" id="secondary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.045,0.011667,0.91,0.235</shape>
+     <shape comment="1">rectangle:0.045,0.256667,0.91,0.238333</shape>
+     <shape comment="2">rectangle:0.045,0.501667,0.9,0.236667</shape>
+     <shape comment="3">rectangle:0.03,0.751667,0.925,0.238333</shape>
+    </shaper>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="naranjacon-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">ellipse:0.120261,0.285,0.062745,0.065</shape>
+     <shape comment="1">ellipse:0.189542,0.26,0.058824,0.058333</shape>
+     <shape comment="2">ellipse:0.166013,0.341667,0.054902,0.053333</shape>
+     <shape comment="3">ellipse:0.235294,0.308333,0.052288,0.053333</shape>
+     <shape comment="4">ellipse:0.213072,0.371667,0.071895,0.066667</shape>
+     <shape comment="5">ellipse:0.403922,0.278333,0.052288,0.06</shape>
+     <shape comment="6">ellipse:0.464052,0.236667,0.054902,0.068333</shape>
+     <shape comment="7">ellipse:0.440523,0.323333,0.067974,0.075</shape>
+     <shape comment="8">ellipse:0.518954,0.295,0.060131,0.065</shape>
+     <shape comment="9">ellipse:0.512418,0.37,0.054902,0.053333</shape>
+     <shape comment="10">ellipse:0.708497,0.281667,0.062745,0.061667</shape>
+     <shape comment="11">ellipse:0.779085,0.25,0.057516,0.063333</shape>
+     <shape comment="12">ellipse:0.747712,0.33,0.060131,0.071667</shape>
+     <shape comment="13">ellipse:0.816993,0.296667,0.064052,0.065</shape>
+     <shape comment="14">ellipse:0.811765,0.363333,0.058824,0.058333</shape>
+     <shape comment="15">rectangle:0.27451,0.498333,0.096732,0.08</shape>
+     <shape comment="16">rectangle:0.430065,0.5,0.100654,0.076667</shape>
+     <shape comment="17">rectangle:0.584314,0.501667,0.095425,0.075</shape>
+     <shape comment="18">rectangle:0.40915,0.745,0.100654,0.075</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" secondary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@associations.ComplexAssociation" name="COMPLEJA2" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xFF9966" />
+     </style>
+     <p>RELACIONA LA RESPUESTA CORRECTA EN CADA OPCIÓN...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x66FFFF" />
+     </style>
+     <p>ESO ES CORRECTO...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="WB00780L.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCCCCFF" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="GLUESIN-resized.jpg" id="primary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.046414,0.161667,0.265823,0.153333</shape>
+     <shape comment="1">rectangle:0.367089,0.156667,0.263713,0.156667</shape>
+     <shape comment="2">rectangle:0.683544,0.158333,0.263713,0.151667</shape>
+     <shape comment="3">rectangle:0.567511,0.336667,0.086498,0.058333</shape>
+     <shape comment="4">rectangle:0.054852,0.443333,0.259494,0.155</shape>
+     <shape comment="5">rectangle:0.375527,0.441667,0.263713,0.155</shape>
+     <shape comment="6">rectangle:0.689873,0.443333,0.267932,0.153333</shape>
+     <shape comment="7">rectangle:0.567511,0.613333,0.088608,0.06</shape>
+     <shape comment="8">rectangle:0.175105,0.723333,0.28481,0.178333</shape>
+     <shape comment="9">rectangle:0.529536,0.721667,0.280591,0.18</shape>
+     <shape comment="10">rectangle:0.611814,0.918333,0.090717,0.053333</shape>
+    </shaper>
+    <ids>4 4 4 1 2 2 2 3 0 0 5</ids>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="6GLUE-resized.jpg" id="secondary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.00875,0.01983,0.31875,0.467422</shape>
+     <shape comment="1">rectangle:0.3375,0.01983,0.3225,0.467422</shape>
+     <shape comment="2">rectangle:0.67,0.01983,0.32,0.467422</shape>
+     <shape comment="3">rectangle:0.01,0.507082,0.32125,0.470255</shape>
+     <shape comment="4">rectangle:0.3375,0.504249,0.325,0.478754</shape>
+     <shape comment="5">rectangle:0.6725,0.507082,0.31875,0.475921</shape>
+    </shaper>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="GLUECON-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.046414,0.161667,0.265823,0.153333</shape>
+     <shape comment="1">rectangle:0.367089,0.156667,0.263713,0.156667</shape>
+     <shape comment="2">rectangle:0.683544,0.158333,0.263713,0.151667</shape>
+     <shape comment="3">rectangle:0.567511,0.336667,0.086498,0.058333</shape>
+     <shape comment="4">rectangle:0.054852,0.443333,0.259494,0.155</shape>
+     <shape comment="5">rectangle:0.375527,0.441667,0.263713,0.155</shape>
+     <shape comment="6">rectangle:0.689873,0.443333,0.267932,0.153333</shape>
+     <shape comment="7">rectangle:0.567511,0.613333,0.088608,0.06</shape>
+     <shape comment="8">rectangle:0.175105,0.723333,0.28481,0.178333</shape>
+     <shape comment="9">rectangle:0.529536,0.721667,0.280591,0.18</shape>
+     <shape comment="10">rectangle:0.611814,0.918333,0.090717,0.053333</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" secondary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@puzzles.DoublePuzzle" name="DOBLE" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xFFCC33" />
+     </style>
+     <p>ACOMODA LAS PIEZAS...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x33FFCC" />
+     </style>
+     <p>MUY BIEN, ADIOS...</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="J0143748.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFF3333" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="7" cols="5" border="true" image="ÑAS-resized.jpg">
+    <style>
+     <color background="0xCCFFFF" />
+    </style>
+    <shaper class="@ClassicJigSaw" cols="5" rows="7" />
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@panels.InformationScreen" name="FIN" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="2.7">
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x33FF00" />
+     </style>
+     <p>ESTE ES EL FIN...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xC0C0C0">
+     <image name="WB02074_.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x00CCFF" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="true" image="FINAL-resized.jpg">
+    <style borderStroke="10.0" markerStroke="2.7">
+     <font family="Arial" size="17" bold="true" />
+     <color border="0x3300FF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+   </cells>
+  </activity>
+  <activity class="@panels.InformationScreen" name="INICIO" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x00FFFF" />
+     </style>
+     <p>LEE CON CUIDADO EL TEMA Y APRENDE...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xC0C0C0">
+     <image name="WB02214_.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFF99CC" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="true" image="portada-resized.jpg">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+   </cells>
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP1" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" />
+      <color background="0xFFCCFF" />
+     </style>
+     <p>LEE Y CONSTESTA CORRECTAMENTE...</p>
+    </cell>
+    <cell type="final">
+     <style borderStroke="0.7" markerStroke="2.7">
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xCCFFCC" />
+     </style>
+     <p>ESO ES CORRECTO...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="J0143743.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFF9999" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="fresasin-resized.jpg" id="primary">
+    <style borderStroke="9.3" markerStroke="2.7">
+     <color border="0xFF0066" />
+    </style>
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.498677,0.548333,0.084656,0.058333</shape>
+     <shape comment="1">rectangle:0.496032,0.695,0.085979,0.055</shape>
+     <shape comment="2">rectangle:0.497354,0.836667,0.083333,0.056667</shape>
+    </shaper>
+   </cells>
+   <cells rows="3" cols="1" cellWidth="108.0" cellHeight="72.0" border="true" id="answers">
+    <style>
+     <font family="Arial Black" size="36" bold="true" />
+     <color background="0xFFFFCC" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="3" />
+    <cell>
+     <p>6</p>
+    </cell>
+    <cell>
+     <p>6</p>
+    </cell>
+    <cell>
+     <p>6</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="fresacon-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.498677,0.548333,0.084656,0.058333</shape>
+     <shape comment="1">rectangle:0.496032,0.695,0.085979,0.055</shape>
+     <shape comment="2">rectangle:0.497354,0.836667,0.083333,0.056667</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP10" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xFFCCCC" />
+     </style>
+     <p>LEE CON CUIDADO Y ESCRIBE LA RESPUESTA EN CADA OPCION...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x99FF66" />
+     </style>
+     <p>ESO ES CORRECTO...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="J0143743.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFF9999" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="canastasin-resized.jpg" id="primary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.253846,0.423333,0.120513,0.061667</shape>
+     <shape comment="1">rectangle:0.444872,0.421667,0.121795,0.065</shape>
+     <shape comment="2">rectangle:0.638462,0.425,0.120513,0.058333</shape>
+     <shape comment="3">rectangle:0.832051,0.425,0.120513,0.06</shape>
+     <shape comment="4">rectangle:0.119231,0.813333,0.102564,0.101667</shape>
+     <shape comment="5">rectangle:0.294872,0.815,0.105128,0.101667</shape>
+     <shape comment="6">rectangle:0.482051,0.816667,0.094872,0.101667</shape>
+     <shape comment="7">rectangle:0.65641,0.82,0.101282,0.098333</shape>
+     <shape comment="8">rectangle:0.834615,0.815,0.094872,0.101667</shape>
+     <shape comment="9">rectangle:0.484615,0.933333,0.123077,0.043333</shape>
+    </shaper>
+   </cells>
+   <cells rows="5" cols="2" cellWidth="174.0" cellHeight="103.0" border="true" id="answers">
+    <style borderStroke="0.7" markerStroke="5.0">
+     <font family="Arial Black" size="36" bold="true" />
+     <color background="0x00FFCC" />
+    </style>
+    <shaper class="@Rectangular" cols="2" rows="5" />
+    <cell>
+     <p>5</p>
+    </cell>
+    <cell>
+     <p>5</p>
+    </cell>
+    <cell>
+     <p>5</p>
+    </cell>
+    <cell>
+     <p>5</p>
+    </cell>
+    <cell>
+     <p>7</p>
+    </cell>
+    <cell>
+     <p>7</p>
+    </cell>
+    <cell>
+     <p>7</p>
+    </cell>
+    <cell>
+     <p>7</p>
+    </cell>
+    <cell>
+     <p>7</p>
+    </cell>
+    <cell>
+     <p>7</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="canastacon-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.253846,0.423333,0.120513,0.061667</shape>
+     <shape comment="1">rectangle:0.444872,0.421667,0.121795,0.065</shape>
+     <shape comment="2">rectangle:0.638462,0.425,0.120513,0.058333</shape>
+     <shape comment="3">rectangle:0.832051,0.425,0.120513,0.06</shape>
+     <shape comment="4">rectangle:0.119231,0.813333,0.102564,0.101667</shape>
+     <shape comment="5">rectangle:0.294872,0.815,0.105128,0.101667</shape>
+     <shape comment="6">rectangle:0.482051,0.816667,0.094872,0.101667</shape>
+     <shape comment="7">rectangle:0.65641,0.82,0.101282,0.098333</shape>
+     <shape comment="8">rectangle:0.834615,0.815,0.094872,0.101667</shape>
+     <shape comment="9">rectangle:0.484615,0.933333,0.123077,0.043333</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP11" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xCCFF66" />
+     </style>
+     <p>LEE CON CUIDADO CADA UNA DE LAS OPCIONES...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xFFCCCC" />
+     </style>
+     <p>CORRECTO...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="J0143752.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFF33CC" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="CORASIN-resized.jpg" id="primary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.715217,0.641667,0.106522,0.066667</shape>
+     <shape comment="1">rectangle:0.715217,0.733333,0.11087,0.066667</shape>
+     <shape comment="2">rectangle:0.721739,0.823333,0.102174,0.07</shape>
+     <shape comment="3">rectangle:0.719565,0.913333,0.108696,0.07</shape>
+    </shaper>
+   </cells>
+   <cells rows="4" cols="1" cellWidth="232.0" cellHeight="114.0" border="true" id="answers">
+    <style>
+     <font family="Arial Black" size="72" bold="true" />
+     <color background="0x99FF99" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="4" />
+    <cell>
+     <p>21</p>
+    </cell>
+    <cell>
+     <p>3</p>
+    </cell>
+    <cell>
+     <p>7</p>
+    </cell>
+    <cell>
+     <p>0</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="CORACON-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.715217,0.641667,0.106522,0.066667</shape>
+     <shape comment="1">rectangle:0.715217,0.733333,0.11087,0.066667</shape>
+     <shape comment="2">rectangle:0.721739,0.823333,0.102174,0.07</shape>
+     <shape comment="3">rectangle:0.719565,0.913333,0.108696,0.07</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP12" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x33FFCC" />
+     </style>
+     <p>LEE CON CUIDADO CADA OPCION Y CONTESTA CORRECTAMENTE...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xFFCC66" />
+     </style>
+     <p>ESO ES CORRECTO...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="WB02214_.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFF6600" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="pastelessin-resized.jpg" id="primary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.176344,0.185,0.565591,0.045</shape>
+     <shape comment="1">rectangle:0.165591,0.436667,0.48172,0.043333</shape>
+     <shape comment="2">rectangle:0.169892,0.675,0.509677,0.046667</shape>
+     <shape comment="3">rectangle:0.172043,0.926667,0.524731,0.046667</shape>
+    </shaper>
+    <ids>0 1 2 3</ids>
+   </cells>
+   <cells rows="4" cols="1" cellWidth="81.0" cellHeight="108.0" border="true" id="answers">
+    <style borderStroke="0.7" markerStroke="5.0">
+     <font family="Arial Black" size="48" bold="true" />
+     <color background="0x66FF66" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="4" />
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>3</p>
+    </cell>
+    <cell>
+     <p>2</p>
+    </cell>
+    <cell>
+     <p>3</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="pasteles con-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.176344,0.185,0.565591,0.045</shape>
+     <shape comment="1">rectangle:0.165591,0.436667,0.48172,0.043333</shape>
+     <shape comment="2">rectangle:0.169892,0.675,0.509677,0.046667</shape>
+     <shape comment="3">rectangle:0.172043,0.926667,0.524731,0.046667</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP13" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x009999" />
+     </style>
+     <p>CONTESTA EN CADA CASO LO QUE SE TE PIDE...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x33FF66" />
+     </style>
+     <p>GENIAL. MUY BIEN...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="J0143748.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x3399FF" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="DELFINSIN-resized.jpg" id="primary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.272258,0.278333,0.141935,0.091667</shape>
+     <shape comment="1">rectangle:0.357419,0.395,0.114839,0.066667</shape>
+     <shape comment="2">ellipse:0.55871,0.248333,0.065806,0.078333</shape>
+     <shape comment="3">ellipse:0.8,0.25,0.059355,0.08</shape>
+     <shape comment="4">rectangle:0.701935,0.323333,0.127742,0.063333</shape>
+     <shape comment="5">rectangle:0.820645,0.413333,0.112258,0.06</shape>
+     <shape comment="6">rectangle:0.341935,0.685,0.139355,0.058333</shape>
+     <shape comment="7">rectangle:0.233548,0.786667,0.131613,0.07</shape>
+     <shape comment="8">rectangle:0.747097,0.843333,0.139355,0.065</shape>
+    </shaper>
+    <ids>0 1 2 3 4 5 6 7 8</ids>
+   </cells>
+   <cells rows="5" cols="2" cellWidth="119.0" cellHeight="77.0" border="true" id="answers">
+    <style>
+     <font family="Arial" size="48" bold="true" />
+     <color background="0xCCCCFF" />
+    </style>
+    <shaper class="@Rectangular" cols="2" rows="5" />
+    <cell>
+     <p>5</p>
+    </cell>
+    <cell>
+     <p>5</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>6</p>
+    </cell>
+    <cell>
+     <p>6</p>
+    </cell>
+    <cell>
+     <p>14</p>
+    </cell>
+    <cell />
+   </cells>
+   <cells rows="1" cols="1" border="true" image="DELFINCON-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.272258,0.278333,0.141935,0.091667</shape>
+     <shape comment="1">rectangle:0.357419,0.395,0.114839,0.066667</shape>
+     <shape comment="2">ellipse:0.55871,0.248333,0.065806,0.078333</shape>
+     <shape comment="3">ellipse:0.8,0.25,0.059355,0.08</shape>
+     <shape comment="4">rectangle:0.701935,0.323333,0.127742,0.063333</shape>
+     <shape comment="5">rectangle:0.820645,0.413333,0.112258,0.06</shape>
+     <shape comment="6">rectangle:0.341935,0.685,0.139355,0.058333</shape>
+     <shape comment="7">rectangle:0.233548,0.786667,0.131613,0.07</shape>
+     <shape comment="8">rectangle:0.747097,0.843333,0.139355,0.065</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP14" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xFFCCCC" />
+     </style>
+     <p>CONTESTA LO QUE SE TE PIDE...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x99CCFF" />
+     </style>
+     <p>SUPER...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="J0143749.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x6633FF" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="PIZSIN-resized.jpg" id="primary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.134443,0.178333,0.489117,0.178333</shape>
+     <shape comment="1">rectangle:0.133163,0.39,0.494238,0.181667</shape>
+     <shape comment="2">rectangle:0.134443,0.618333,0.492958,0.173333</shape>
+     <shape comment="3">rectangle:0.142125,0.825,0.072983,0.116667</shape>
+    </shaper>
+   </cells>
+   <cells rows="4" cols="1" cellWidth="142.0" cellHeight="72.0" border="true" id="answers">
+    <style borderStroke="0.7" markerStroke="5.0">
+     <font family="Arial Black" size="24" bold="true" />
+     <color background="0x00FFCC" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="4" />
+    <cell>
+     <p>3</p>
+    </cell>
+    <cell>
+     <p>3</p>
+    </cell>
+    <cell>
+     <p>3</p>
+    </cell>
+    <cell>
+     <p>3</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="PIZCON-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.134443,0.178333,0.489117,0.178333</shape>
+     <shape comment="1">rectangle:0.133163,0.39,0.494238,0.181667</shape>
+     <shape comment="2">rectangle:0.134443,0.618333,0.492958,0.173333</shape>
+     <shape comment="3">rectangle:0.142125,0.825,0.072983,0.116667</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP15" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x9999FF" />
+     </style>
+     <p>¿QUE SE TE PIDE?, HAZ CORRESCTAMENTE...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x00FF00" />
+     </style>
+     <p>GENIAL...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="WB02074_.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFF66FF" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="BOCASIN-resized.jpg" id="primary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.151282,0.155,0.529487,0.181667</shape>
+     <shape comment="1">rectangle:0.152564,0.381667,0.528205,0.185</shape>
+     <shape comment="2">rectangle:0.148718,0.6,0.528205,0.181667</shape>
+     <shape comment="3">rectangle:0.169231,0.818333,0.080769,0.115</shape>
+    </shaper>
+    <ids>0 1 2 3</ids>
+   </cells>
+   <cells rows="4" cols="1" cellWidth="160.0" cellHeight="70.0" border="true" id="answers">
+    <style>
+     <font family="Arial Black" size="48" bold="true" />
+     <color background="0xFFFF99" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="4" />
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="BOA-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.151282,0.155,0.529487,0.181667</shape>
+     <shape comment="1">rectangle:0.152564,0.381667,0.528205,0.185</shape>
+     <shape comment="2">rectangle:0.148718,0.6,0.528205,0.181667</shape>
+     <shape comment="3">rectangle:0.169231,0.818333,0.080769,0.115</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP2" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xCCCCFF" />
+     </style>
+     <p>LEE Y CONTESTA...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x66FFCC" />
+     </style>
+     <p>GENIAL...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="J0143744.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFFCCCC" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="botonessin-resized.jpg" id="primary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">ellipse:0.1,0.520349,0.08125,0.116279</shape>
+     <shape comment="1">ellipse:0.4825,0.5,0.095,0.133721</shape>
+     <shape comment="2">ellipse:0.73375,0.502907,0.08875,0.130814</shape>
+     <shape comment="3">ellipse:0.02,0.72093,0.09125,0.133721</shape>
+     <shape comment="4">ellipse:0.1475,0.715116,0.0875,0.130814</shape>
+     <shape comment="5">ellipse:0.2625,0.718023,0.095,0.130814</shape>
+     <shape comment="6">ellipse:0.68,0.726744,0.075,0.125</shape>
+    </shaper>
+   </cells>
+   <cells rows="7" cols="1" cellWidth="117.0" cellHeight="50.0" border="true" id="answers">
+    <style>
+     <font family="Arial Black" size="22" bold="true" />
+     <color background="0xCCFF99" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="7" />
+    <cell>
+     <p>8</p>
+    </cell>
+    <cell>
+     <p>2</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>8</p>
+    </cell>
+    <cell>
+     <p>2</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="botonescon-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">ellipse:0.1,0.520349,0.08125,0.116279</shape>
+     <shape comment="1">ellipse:0.4825,0.5,0.095,0.133721</shape>
+     <shape comment="2">ellipse:0.73375,0.502907,0.08875,0.130814</shape>
+     <shape comment="3">ellipse:0.02,0.72093,0.09125,0.133721</shape>
+     <shape comment="4">ellipse:0.1475,0.715116,0.0875,0.130814</shape>
+     <shape comment="5">ellipse:0.2625,0.718023,0.095,0.130814</shape>
+     <shape comment="6">ellipse:0.68,0.726744,0.075,0.125</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP3" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xCCFF66" />
+     </style>
+     <p>CONTESTA SEGUN LOS DATOS EN PANTALLA...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xFFCC99" />
+     </style>
+     <p>ERES MUY LISTO...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="J0143748.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFF99FF" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="jarronsin-resized.jpg" id="primary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">ellipse:0.09625,0.502907,0.095,0.133721</shape>
+     <shape comment="1">ellipse:0.46,0.520349,0.0975,0.116279</shape>
+     <shape comment="2">rectangle:0.5925,0.177326,0.36375,0.462209</shape>
+     <shape comment="3">ellipse:0.02,0.723837,0.0825,0.125</shape>
+     <shape comment="4">ellipse:0.12125,0.738372,0.10125,0.116279</shape>
+     <shape comment="5">ellipse:0.25125,0.726744,0.09125,0.122093</shape>
+     <shape comment="6">ellipse:0.63375,0.741279,0.085,0.113372</shape>
+    </shaper>
+    <ids>0 1 2 3 4 5 6</ids>
+   </cells>
+   <cells rows="7" cols="1" cellWidth="94.0" cellHeight="67.0" border="true" id="answers">
+    <style>
+     <font family="Arial Black" size="22" bold="true" />
+     <color background="0xFF9999" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="7" />
+    <cell>
+     <p>12</p>
+    </cell>
+    <cell>
+     <p>3</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>12</p>
+    </cell>
+    <cell>
+     <p>3</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="jarrroncon-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">ellipse:0.09625,0.502907,0.095,0.133721</shape>
+     <shape comment="1">ellipse:0.46,0.520349,0.0975,0.116279</shape>
+     <shape comment="2">rectangle:0.5925,0.177326,0.36375,0.462209</shape>
+     <shape comment="3">ellipse:0.02,0.723837,0.0825,0.125</shape>
+     <shape comment="4">ellipse:0.12125,0.738372,0.10125,0.116279</shape>
+     <shape comment="5">ellipse:0.25125,0.726744,0.09125,0.122093</shape>
+     <shape comment="6">ellipse:0.63375,0.741279,0.085,0.113372</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP4" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xFFCCCC" />
+     </style>
+     <p>LEE CON CUIDADO LO QUE SE TE PIDE Y CONTESTA...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xFFFFCC" />
+     </style>
+     <p>GENIAL, MUY BIEN...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="J0143749.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFF9999" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="cuadrosin-resized.jpg" id="primary">
+    <style>
+     <font family="Arial Black" size="36" />
+     <color background="0x00FFCC" />
+    </style>
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.321196,0.375,0.083225,0.086667</shape>
+     <shape comment="1">rectangle:0.436931,0.375,0.06632,0.08</shape>
+     <shape comment="2">M:0.046814,0.126667|L:0.053316,0.361667|L:0.548765,0.365|L:0.550065,0.465|L:0.642393,0.465|L:0.642393,0.363333|L:0.937581,0.366667|L:0.941482,0.123333|L:0.048114,0.128333|L:0.046814,0.126667</shape>
+     <shape comment="3">rectangle:0.055917,0.783333,0.897269,0.155</shape>
+    </shaper>
+   </cells>
+   <cells rows="2" cols="2" cellWidth="187.0" cellHeight="104.0" border="false" id="answers">
+    <style>
+     <font family="Arial Black" size="36" bold="true" />
+     <color background="0xCCFF99" />
+    </style>
+    <shaper class="@Rectangular" cols="2" rows="2" />
+    <cell>
+     <p>20</p>
+    </cell>
+    <cell>
+     <p>2</p>
+    </cell>
+    <cell>
+     <p>10</p>
+    </cell>
+    <cell>
+     <p>LE SOBRA UNA|LE SOBRA 1|LE SOBRA UNO</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="cuadro con-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.321196,0.375,0.083225,0.086667</shape>
+     <shape comment="1">rectangle:0.436931,0.375,0.06632,0.08</shape>
+     <shape comment="2">M:0.046814,0.126667|L:0.053316,0.361667|L:0.548765,0.365|L:0.550065,0.465|L:0.642393,0.465|L:0.642393,0.363333|L:0.937581,0.366667|L:0.941482,0.123333|L:0.048114,0.128333|L:0.046814,0.126667</shape>
+     <shape comment="3">rectangle:0.055917,0.783333,0.897269,0.155</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP5" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x00FFCC" />
+     </style>
+     <p>LEE CON CUIDADO Y CONTESTA CORRECTAMENTE...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xFFFFCC" />
+     </style>
+     <p>ESO ES CORRECTO...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="J0143743.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xFF3399" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="CARASIN-resized.jpg" id="primary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.251256,0.273333,0.109296,0.166667</shape>
+     <shape comment="1">rectangle:0.404523,0.27,0.111809,0.17</shape>
+     <shape comment="2">rectangle:0.561558,0.268333,0.110553,0.175</shape>
+     <shape comment="3">rectangle:0.718593,0.27,0.110553,0.17</shape>
+     <shape comment="4">rectangle:0.869347,0.268333,0.110553,0.17</shape>
+     <shape comment="5">M:0.227387,0.975|L:0.224874,0.91|L:0.288945,0.878333|L:0.373116,0.86|L:0.385678,0.748333|L:0.383166,0.67|L:0.383166,0.606667|L:0.438442,0.593333|L:0.498744,0.593333|L:0.552764,0.613333|L:0.561558,0.715|L:0.53392,0.778333|L:0.527638,0.82|L:0.54397,0.871667|L:0.453518,0.875|L:0.384422,0.883333|L:0.395729,0.976667|L:0.375628,0.985|L:0.228643,0.983333|L:0.227387,0.973333|L:0.227387,0.975</shape>
+     <shape comment="6">M:0.428392,0.9|L:0.429648,0.988333|L:0.592965,0.986667|L:0.595477,0.906667|L:0.756281,0.888333|L:0.801508,0.688333|L:0.775126,0.63|L:0.763819,0.575|L:0.699749,0.576667|L:0.620603,0.603333|L:0.603015,0.675|L:0.624372,0.771667|L:0.591709,0.856667|L:0.577889,0.89|L:0.427136,0.898333|L:0.428392,0.9</shape>
+     <shape comment="7">M:0.626884,0.908333|L:0.634422,0.983333|L:0.81407,0.983333|L:0.934673,0.888333|L:0.983668,0.805|L:0.994975,0.711667|L:0.993719,0.58|L:0.844221,0.563333|L:0.842965,0.633333|L:0.820352,0.835|L:0.78392,0.89|L:0.628141,0.905|L:0.626884,0.908333</shape>
+    </shaper>
+   </cells>
+   <cells rows="4" cols="2" cellWidth="178.0" cellHeight="90.0" border="true" id="answers">
+    <style borderStroke="0.7" markerStroke="5.0">
+     <font family="Arial Black" size="22" bold="true" />
+     <color background="0xFFFF00" />
+    </style>
+    <shaper class="@Rectangular" cols="2" rows="4" />
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>15</p>
+    </cell>
+    <cell>
+     <p>3</p>
+    </cell>
+    <cell>
+     <p>5</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="CARACON-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.251256,0.273333,0.109296,0.166667</shape>
+     <shape comment="1">rectangle:0.404523,0.27,0.111809,0.17</shape>
+     <shape comment="2">rectangle:0.561558,0.268333,0.110553,0.175</shape>
+     <shape comment="3">rectangle:0.718593,0.27,0.110553,0.17</shape>
+     <shape comment="4">rectangle:0.869347,0.268333,0.110553,0.17</shape>
+     <shape comment="5">M:0.227387,0.975|L:0.224874,0.91|L:0.288945,0.878333|L:0.373116,0.86|L:0.385678,0.748333|L:0.383166,0.67|L:0.383166,0.606667|L:0.438442,0.593333|L:0.498744,0.593333|L:0.552764,0.613333|L:0.561558,0.715|L:0.53392,0.778333|L:0.527638,0.82|L:0.54397,0.871667|L:0.453518,0.875|L:0.384422,0.883333|L:0.395729,0.976667|L:0.375628,0.985|L:0.228643,0.983333|L:0.227387,0.973333|L:0.227387,0.975</shape>
+     <shape comment="6">M:0.428392,0.9|L:0.429648,0.988333|L:0.592965,0.986667|L:0.595477,0.906667|L:0.756281,0.888333|L:0.801508,0.688333|L:0.775126,0.63|L:0.763819,0.575|L:0.699749,0.576667|L:0.620603,0.603333|L:0.603015,0.675|L:0.624372,0.771667|L:0.591709,0.856667|L:0.577889,0.89|L:0.427136,0.898333|L:0.428392,0.9</shape>
+     <shape comment="7">M:0.626884,0.908333|L:0.634422,0.983333|L:0.81407,0.983333|L:0.934673,0.888333|L:0.983668,0.805|L:0.994975,0.711667|L:0.993719,0.58|L:0.844221,0.563333|L:0.842965,0.633333|L:0.820352,0.835|L:0.78392,0.89|L:0.628141,0.905|L:0.626884,0.908333</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP6" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x99FF99" />
+     </style>
+     <p>ANALIZA Y RESUELVE CADA PROBLEMA... </p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xFFCC99" />
+     </style>
+     <p>GENIAL, CORRECTO...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="WB02214_.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x66CCFF" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="PANSIN-resized.jpg" id="primary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.181703,0.185,0.076239,0.113333</shape>
+     <shape comment="1">rectangle:0.227446,0.33,0.063532,0.096667</shape>
+     <shape comment="2">rectangle:0.345616,0.331667,0.060991,0.098333</shape>
+     <shape comment="3">rectangle:0.692503,0.176667,0.07751,0.116667</shape>
+     <shape comment="4">rectangle:0.736976,0.325,0.060991,0.103333</shape>
+     <shape comment="5">rectangle:0.852605,0.33,0.066074,0.098333</shape>
+     <shape comment="6">rectangle:0.43202,0.646667,0.076239,0.113333</shape>
+     <shape comment="7">rectangle:0.476493,0.793333,0.062262,0.098333</shape>
+     <shape comment="8">rectangle:0.592122,0.795,0.060991,0.098333</shape>
+    </shaper>
+   </cells>
+   <cells rows="3" cols="3" cellWidth="117.0" cellHeight="103.0" border="true" id="answers">
+    <style>
+     <font family="Arial Black" size="22" bold="true" />
+     <color background="0xFFCCCC" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="3" />
+    <cell>
+     <p>6</p>
+    </cell>
+    <cell>
+     <p>6</p>
+    </cell>
+    <cell>
+     <p>42</p>
+    </cell>
+    <cell>
+     <p>8</p>
+    </cell>
+    <cell>
+     <p>8</p>
+    </cell>
+    <cell>
+     <p>72</p>
+    </cell>
+    <cell>
+     <p>9</p>
+    </cell>
+    <cell>
+     <p>9</p>
+    </cell>
+    <cell>
+     <p>81</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="PANCON-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.181703,0.185,0.076239,0.113333</shape>
+     <shape comment="1">rectangle:0.227446,0.33,0.063532,0.096667</shape>
+     <shape comment="2">rectangle:0.345616,0.331667,0.060991,0.098333</shape>
+     <shape comment="3">rectangle:0.692503,0.176667,0.07751,0.116667</shape>
+     <shape comment="4">rectangle:0.736976,0.325,0.060991,0.103333</shape>
+     <shape comment="5">rectangle:0.852605,0.33,0.066074,0.098333</shape>
+     <shape comment="6">rectangle:0.43202,0.646667,0.076239,0.113333</shape>
+     <shape comment="7">rectangle:0.476493,0.793333,0.062262,0.098333</shape>
+     <shape comment="8">rectangle:0.592122,0.795,0.060991,0.098333</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP7" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x9999FF" />
+     </style>
+     <p>LEE CON CUIDADO Y CONTESTA...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" />
+      <color background="0x66FFFF" />
+     </style>
+     <p>QUE BIEN LO HACES...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="J0143749.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xCC99FF" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="tazasin-resized.jpg" id="primary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.26933,0.15,0.216495,0.066667</shape>
+     <shape comment="1">rectangle:0.186856,0.306667,0.108247,0.061667</shape>
+     <shape comment="2">rectangle:0.197165,0.416667,0.104381,0.061667</shape>
+     <shape comment="3">rectangle:0.193299,0.526667,0.110825,0.068333</shape>
+     <shape comment="4">rectangle:0.193299,0.948333,0.090206,0.041667</shape>
+     <shape comment="5">rectangle:0.675258,0.933333,0.090206,0.043333</shape>
+    </shaper>
+   </cells>
+   <cells rows="3" cols="2" cellWidth="184.0" cellHeight="110.0" border="true" id="answers">
+    <style>
+     <font family="Arial Black" size="36" />
+     <color background="0x00FFCC" />
+    </style>
+    <shaper class="@Rectangular" cols="2" rows="3" />
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>6</p>
+    </cell>
+    <cell>
+     <p>3</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="tazacon-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.26933,0.15,0.216495,0.066667</shape>
+     <shape comment="1">rectangle:0.186856,0.306667,0.108247,0.061667</shape>
+     <shape comment="2">rectangle:0.197165,0.416667,0.104381,0.061667</shape>
+     <shape comment="3">rectangle:0.193299,0.526667,0.110825,0.068333</shape>
+     <shape comment="4">rectangle:0.193299,0.948333,0.090206,0.041667</shape>
+     <shape comment="5">rectangle:0.675258,0.933333,0.090206,0.043333</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP8" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x00FFCC" />
+     </style>
+     <p>ESCRIBE ¿CUÁNTAS MANZANAS Y CANICAS LE TOCAN EN CADA CASO?...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xFFCC99" />
+     </style>
+     <p>ESO ES CORRECTO...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="J0143748.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x00CCFF" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="canicassin-resized.jpg" id="primary">
+    <style margin="11" borderStroke="10.0" markerStroke="2.7">
+     <color border="0xFF0000" />
+    </style>
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.066667,0.143333,0.126923,0.125</shape>
+     <shape comment="1">rectangle:0.230769,0.145,0.124359,0.125</shape>
+     <shape comment="2">rectangle:0.394872,0.145,0.124359,0.126667</shape>
+     <shape comment="3">rectangle:0.819231,0.131667,0.055128,0.055</shape>
+     <shape comment="4">ellipse:0.014103,0.79,0.187179,0.21</shape>
+     <shape comment="5">ellipse:0.203846,0.811667,0.203846,0.185</shape>
+     <shape comment="6">ellipse:0.412821,0.81,0.170513,0.183333</shape>
+     <shape comment="7">ellipse:0.601282,0.818333,0.167949,0.17</shape>
+     <shape comment="8">ellipse:0.794872,0.831667,0.164103,0.156667</shape>
+     <shape comment="9">rectangle:0.805128,0.538333,0.05,0.041667</shape>
+    </shaper>
+   </cells>
+   <cells rows="5" cols="2" cellWidth="176.0" cellHeight="93.0" border="true" id="answers">
+    <style borderStroke="0.7" markerStroke="5.0">
+     <font family="Arial Black" size="26" />
+     <color background="0xFFCC99" />
+    </style>
+    <shaper class="@Rectangular" cols="2" rows="5" />
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>4</p>
+    </cell>
+    <cell>
+     <p>6</p>
+    </cell>
+    <cell>
+     <p>6</p>
+    </cell>
+    <cell>
+     <p>6</p>
+    </cell>
+    <cell>
+     <p>6</p>
+    </cell>
+    <cell>
+     <p>6</p>
+    </cell>
+    <cell>
+     <p>6</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="canicascon-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.066667,0.143333,0.126923,0.125</shape>
+     <shape comment="1">rectangle:0.230769,0.145,0.124359,0.125</shape>
+     <shape comment="2">rectangle:0.394872,0.145,0.124359,0.126667</shape>
+     <shape comment="3">rectangle:0.819231,0.131667,0.055128,0.055</shape>
+     <shape comment="4">ellipse:0.014103,0.79,0.187179,0.21</shape>
+     <shape comment="5">ellipse:0.203846,0.811667,0.203846,0.185</shape>
+     <shape comment="6">ellipse:0.412821,0.81,0.170513,0.183333</shape>
+     <shape comment="7">ellipse:0.601282,0.818333,0.167949,0.17</shape>
+     <shape comment="8">ellipse:0.794872,0.831667,0.164103,0.156667</shape>
+     <shape comment="9">rectangle:0.805128,0.538333,0.05,0.041667</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="RESP9" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0x66FFCC" />
+     </style>
+     <p>CONTESTA AL REPARTO COMO UNA DIVISION EJEMPLO 100 : 5 Y LUEGO ESCRIBE EL RESULTADO...</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Arial Black" size="22" bold="true" />
+      <color background="0xFFCCCC" />
+     </style>
+     <p>GENIAL, QUE BIEN...</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="J0143743.GIF" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0x9999FF" border="true" />
+    <skin file="@green.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="false" image="TENSIN-resized.jpg" id="primary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.465206,0.215,0.125,0.078333</shape>
+     <shape comment="1">rectangle:0.719072,0.211667,0.166237,0.088333</shape>
+     <shape comment="2">rectangle:0.460052,0.786667,0.10567,0.125</shape>
+     <shape comment="3">rectangle:0.699742,0.833333,0.167526,0.056667</shape>
+    </shaper>
+    <ids>0 1 2 3</ids>
+   </cells>
+   <cells rows="2" cols="2" cellWidth="196.0" cellHeight="104.0" border="true" id="answers">
+    <style borderStroke="0.7" markerStroke="2.7">
+     <font family="Arial Black" size="28" bold="true" />
+     <color background="0x99FFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="2" rows="2" />
+    <cell>
+     <p>90 : 9|90:9</p>
+    </cell>
+    <cell>
+     <p>10</p>
+    </cell>
+    <cell>
+     <p>60 : 5|60:5</p>
+    </cell>
+    <cell>
+     <p>12</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" border="true" image="TRENCON-resized.jpg" id="solvedPrimary">
+    <style />
+    <shaper class="@Holes" cols="1" rows="1">
+     <shape comment="0">rectangle:0.465206,0.215,0.125,0.078333</shape>
+     <shape comment="1">rectangle:0.719072,0.211667,0.166237,0.088333</shape>
+     <shape comment="2">rectangle:0.460052,0.786667,0.10567,0.125</shape>
+     <shape comment="3">rectangle:0.699742,0.833333,0.167526,0.056667</shape>
+    </shaper>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+ </activities>
+ <mediaBag>
+  <media name="J0143743.GIF" file="J0143743.GIF" />
+  <media name="J0143744.GIF" file="J0143744.GIF" />
+  <media name="J0143748.GIF" file="J0143748.GIF" />
+  <media name="J0143749.GIF" file="J0143749.GIF" />
+  <media name="J0143752.GIF" file="J0143752.GIF" />
+  <media name="WB00780L.GIF" file="WB00780L.GIF" />
+  <media name="WB02074_.GIF" file="WB02074_.GIF" />
+  <media name="WB02214_.GIF" file="WB02214_.GIF" />
+  <media name="6GLUE-resized.jpg" file="6GLUE-resized.jpg" />
+  <media name="BOA-resized.jpg" file="BOA-resized.jpg" />
+  <media name="BOCASIN-resized.jpg" file="BOCASIN-resized.jpg" />
+  <media name="botonescon-resized.jpg" file="botonescon-resized.jpg" />
+  <media name="botonessin-resized.jpg" file="botonessin-resized.jpg" />
+  <media name="canastacon-resized.jpg" file="canastacon-resized.jpg" />
+  <media name="canastasin-resized.jpg" file="canastasin-resized.jpg" />
+  <media name="canicascon-resized.jpg" file="canicascon-resized.jpg" />
+  <media name="canicassin-resized.jpg" file="canicassin-resized.jpg" />
+  <media name="CARACON-resized.jpg" file="CARACON-resized.jpg" />
+  <media name="CARASIN-resized.jpg" file="CARASIN-resized.jpg" />
+  <media name="CORACON-resized.jpg" file="CORACON-resized.jpg" />
+  <media name="CORASIN-resized.jpg" file="CORASIN-resized.jpg" />
+  <media name="cuadro con-resized.jpg" file="cuadro con-resized.jpg" />
+  <media name="cuadrosin-resized.jpg" file="cuadrosin-resized.jpg" />
+  <media name="cuatro-resized.jpg" file="cuatro-resized.jpg" />
+  <media name="DELFINCON-resized.jpg" file="DELFINCON-resized.jpg" />
+  <media name="DELFINSIN-resized.jpg" file="DELFINSIN-resized.jpg" />
+  <media name="FINAL-resized.jpg" file="FINAL-resized.jpg" />
+  <media name="fresacon-resized.jpg" file="fresacon-resized.jpg" />
+  <media name="fresasin-resized.jpg" file="fresasin-resized.jpg" />
+  <media name="GLUECON-resized.jpg" file="GLUECON-resized.jpg" />
+  <media name="GLUESIN-resized.jpg" file="GLUESIN-resized.jpg" />
+  <media name="jarronsin-resized.jpg" file="jarronsin-resized.jpg" />
+  <media name="jarrroncon-resized.jpg" file="jarrroncon-resized.jpg" />
+  <media name="naranjacon-resized.jpg" file="naranjacon-resized.jpg" />
+  <media name="naranjassin-resized.jpg" file="naranjassin-resized.jpg" />
+  <media name="PANCON-resized.jpg" file="PANCON-resized.jpg" />
+  <media name="PANSIN-resized.jpg" file="PANSIN-resized.jpg" />
+  <media name="pasteles con-resized.jpg" file="pasteles con-resized.jpg" />
+  <media name="pastelessin-resized.jpg" file="pastelessin-resized.jpg" />
+  <media name="PIZCON-resized.jpg" file="PIZCON-resized.jpg" />
+  <media name="PIZSIN-resized.jpg" file="PIZSIN-resized.jpg" />
+  <media name="portada-resized.jpg" file="portada-resized.jpg" />
+  <media name="tazacon-resized.jpg" file="tazacon-resized.jpg" />
+  <media name="tazasin-resized.jpg" file="tazasin-resized.jpg" />
+  <media name="TENSIN-resized.jpg" file="TENSIN-resized.jpg" />
+  <media name="TRENCON-resized.jpg" file="TRENCON-resized.jpg" />
+  <media name="ÑAS-resized.jpg" file="ÑAS-resized.jpg" />
+ </mediaBag>
+</JClicProject>
+

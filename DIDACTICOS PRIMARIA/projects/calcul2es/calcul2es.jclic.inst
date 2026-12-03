@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Jugamos a contar" authors="Paulí Pérez Calabuig" folder="calcul2es">
+ <file src="calcul2es.jclic.zip" />
+ <file src="calcul2es.jclic.inst" />
+ <shortcut project="calcul2es.jclic.zip" text="Jugamos a contar" description="" icon="" />
+</JClicInstall>
+

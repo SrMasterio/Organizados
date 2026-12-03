@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Matemáticas y Realidad" authors="Juan Chacón Jerez, Mª José Moreno Bayort, Mª del Mar Mota Medina, Raquel Muñoz Vara, Mª de la Paz Pérez Rodríguez, Ascensión Preciado Bravo" folder="matreal">
+ <file src="matreal.jclic.zip" />
+ <file src="matreal.jclic.inst" />
+ <shortcut project="matreal.jclic.zip" text="Matemáticas y Realidad" description="" icon="" />
+</JClicInstall>
+

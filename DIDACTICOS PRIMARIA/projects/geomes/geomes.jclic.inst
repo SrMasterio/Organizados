@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Las circumferencias y Cuerpos geométricos" authors="Miquel A. Claveria y Ricard Saz - Traducción al español:  Aurelio Salvador Baselga" folder="geomes">
+ <file src="geomes.jclic.zip" />
+ <file src="geomes.jclic.inst" />
+ <shortcut project="geomes.jclic.zip" text="Cuerpos geométricos" description="" icon="" />
+</JClicInstall>
+

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="El agua y el aire" authors="Gabriel Arroyo" folder="aguaaire">
+ <file src="aguaaire.jclic.zip" />
+ <file src="aguaaire.jclic.inst" />
+ <shortcut project="aguaaire.jclic.zip" text="El agua y el aire" description="" icon="" />
+</JClicInstall>
+
