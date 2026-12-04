@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="El niño que tenia mal carácter" authors="Antonio Ortiz Santana" folder="caracter">
+ <file src="caracter.jclic.zip" />
+ <file src="caracter.jclic.inst" />
+ <shortcut project="caracter.jclic.zip" text="El niño que tenia mal carácter" description="" icon="" />
+</JClicInstall>
+

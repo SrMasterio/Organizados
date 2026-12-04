@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Conocimiento del medio 4º" authors="Juana Rello Serrano y Francisco García-Pozuelo Díaz" folder="cmedio4">
+ <file src="cmedio4.jclic.zip" />
+ <file src="cmedio4.jclic.inst" />
+ <file src="ecosiste/ecosiste.jclic.zip" />
+ <file src="alimen4/alimen4.jclic.zip" />
+ <shortcut project="cmedio4.jclic.zip" text="Conocimiento del medio 4º" description="" icon="" />
+</JClicInstall>
+

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Numeritos" authors="María Elena Abalo" folder="numerit">
+ <file src="numerit.jclic.zip" />
+ <file src="numerit.jclic.inst" />
+ <shortcut project="numerit.jclic.zip" text="Numeritos" description="" icon="" />
+</JClicInstall>
+

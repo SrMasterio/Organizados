@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Juego limpio" authors="Marc Alegre Casaña" folder="jlimpio">
+ <file src="jlimpio.jclic.zip" />
+ <file src="jlimpio.jclic.inst" />
+ <shortcut project="jlimpio.jclic.zip" text="Juego limpio" description="" icon="" />
+</JClicInstall>
+

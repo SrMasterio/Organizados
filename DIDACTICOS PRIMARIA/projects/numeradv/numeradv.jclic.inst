@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Numeración - DV" authors="Virgilio Pedraz Hernández" folder="numeradv">
+ <file src="numeradv.jclic.zip" />
+ <file src="numeradv.ico.gif" />
+ <file src="num20/num201.jclic.zip" />
+ <file src="num2cif/num2cif1.jclic.zip" />
+ <file src="num3cif/num3cif1.jclic.zip" />
+ <file src="num4cif/num4cif1.jclic.zip" />
+ <file src="num6cif/num6cif1.jclic.zip" />
+ <file src="numsexto/numsexto1.jclic.zip" />
+ <file src="numeradv.jclic.inst" />
+ <shortcut project="numeradv.jclic.zip" text="Numeración - DV" description="" icon="numeradv.ico.gif" />
+</JClicInstall>
+

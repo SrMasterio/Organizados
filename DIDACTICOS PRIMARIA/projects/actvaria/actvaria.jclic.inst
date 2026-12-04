@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Actividades variadas" authors="José Manuel Bartolomé Fernández" folder="actvaria">
+ <file src="actvaria.jclic.zip" />
+ <file src="actvaria.jclic.inst" />
+ <shortcut project="actvaria.jclic.zip" text="Actividades variadas" description="" icon="" />
+</JClicInstall>
+

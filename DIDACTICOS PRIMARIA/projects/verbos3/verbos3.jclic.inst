@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Los verbos" authors="Miriam Castillo Castillo" folder="verbos3">
+ <file src="verbos3.jclic.zip" />
+ <file src="verbos3.jclic.inst" />
+ <shortcut project="verbos3.jclic.zip" text="Los verbos" description="" icon="" />
+</JClicInstall>
+

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Actividades de Matemáticas" authors="José Manuel Bartolomé Fernández" folder="mates3ro">
+ <file src="mates3ro.jclic.zip" />
+ <file src="mates3ro.jclic.inst" />
+ <shortcut project="mates3ro.jclic.zip" text="Actividades de Matemáticas" description="" icon="" />
+</JClicInstall>
+

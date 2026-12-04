@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicInstall title="Trabadas" authors="Manuel Verdugo Hernández" folder="trabadas">
+ <file src="trabadas.jclic.zip" />
+ <file src="trabadas.jclic.inst" />
+ <file src="02dr/02dr.jclic.zip" />
+ <file src="03pr/03pr.jclic.zip" />
+ <file src="04pl/04pl.jclic.zip" />
+ <file src="05br/05br.jclic.zip" />
+ <file src="06bl/06bl.jclic.zip" />
+ <file src="07cr/07cr.jclic.zip" />
+ <file src="08cl/08cl.jclic.zip" />
+ <file src="09fr/09fr.jclic.zip" />
+ <file src="10fl/10fl.jclic.zip" />
+ <file src="11gr/11gr.jclic.zip" />
+ <file src="12gl/12gl.jclic.zip" />
+ <file src="trabadas.ico.gif" />
+ <file src="01tr/01tr.jclic.zip" />
+ <shortcut project="trabadas.jclic.zip" text="Trabadas" description="" icon="trabadas.ico.gif" />
+</JClicInstall>
+
