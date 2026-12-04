@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="La división" authors="Francisco Esteve Herrero" folder="dividir2">
- <file src="dividir2.jclic.zip" />
- <file src="dividir2.jclic.inst" />
- <shortcut project="dividir2.jclic.zip" text="La división" description="" icon="" />
-</JClicInstall>
-

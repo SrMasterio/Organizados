@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="Las tablas de multiplicar" authors="Reinaldo Carrascosa Vallejo" folder="tablamul">
- <file src="tablamul.jclic.zip" />
- <file src="tablamul.jclic.inst" />
- <shortcut project="tablamul.jclic.zip" text="Las tablas de multiplicar" description="" icon="" />
-</JClicInstall>
-

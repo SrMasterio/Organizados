@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="La geometria" authors="Estel Busquets i Núria Matabosch" folder="geomet3">
- <file src="geomet3.jclic.zip" />
- <file src="geomet3.jclic.inst" />
- <shortcut project="geomet3.jclic.zip" text="La geometria" description="" icon="" />
-</JClicInstall>
-

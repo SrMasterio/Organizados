@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="Introducción a las fracciones" authors="José Ignacio Leiva" folder="intrfrac">
- <file src="intrfrac.jclic.zip" />
- <file src="intrfrac.jclic.inst" />
- <shortcut project="intrfrac.jclic.zip" text="Introducción a las fracciones" description="" icon="" />
-</JClicInstall>
-

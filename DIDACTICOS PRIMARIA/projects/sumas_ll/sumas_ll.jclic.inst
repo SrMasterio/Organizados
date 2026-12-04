@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="Sumas llevando 1º curso" authors="José Luis Gómez Toranzo" folder="sumas_ll">
- <file src="sumas_ll.jclic.zip" />
- <file src="sumas_ll.jclic.inst" />
- <shortcut project="sumas_ll.jclic.zip" text="Sumas llevando 1º curso" description="" icon="" />
-</JClicInstall>
-

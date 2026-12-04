@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="Medir el tiempo" authors="Benito García Peinado" folder="meditemp">
- <file src="meditemp.jclic.zip" />
- <file src="meditemp.jclic.inst" />
- <shortcut project="meditemp.jclic.zip" text="Medir el tiempo" description="" icon="" />
-</JClicInstall>
-

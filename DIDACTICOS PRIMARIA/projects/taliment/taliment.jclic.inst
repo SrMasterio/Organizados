@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="Tipos de alimentos" authors="Mamen Sánchez-Migallón Egea" folder="taliment">
- <file src="taliment.jclic.zip" />
- <file src="taliment.jclic.inst" />
- <shortcut project="taliment.jclic.zip" text="Tipos de alimentos" description="" icon="" />
-</JClicInstall>
-

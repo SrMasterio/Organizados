@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="Numeracion en primaria" authors="Aurelio Gutiérrez Fernández" folder="numerac2">
- <file src="numerac2.jclic.zip" />
- <file src="numerac2.jclic.inst" />
- <shortcut project="numerac2.jclic.zip" text="Numeracion en primaria" description="" icon="" />
-</JClicInstall>
-
