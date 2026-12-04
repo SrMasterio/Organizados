@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="Los inventos" authors="Francisco garcía-pozuelo, Juana Rello Serrano" folder="jclic">
- <file src="inventos.jclic.zip" />
- <file src="inventos.jclic.inst" />
- <shortcut project="inventos.jclic.zip" text="Los inventos" description="" icon="" />
-</JClicInstall>
-

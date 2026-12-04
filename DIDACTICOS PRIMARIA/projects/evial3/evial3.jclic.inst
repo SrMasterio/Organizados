@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="Educación Vial para Niños" authors="Fabiana Rubio" folder="evial3">
- <file src="evial3.jclic.zip" />
- <file src="evial3.jclic.inst" />
- <shortcut project="evial3.jclic.zip" text="Educación Vial para Niños" description="" icon="" />
-</JClicInstall>
-

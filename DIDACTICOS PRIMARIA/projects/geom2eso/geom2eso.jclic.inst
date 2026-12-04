@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="Geometría" authors="Gonzalo Trueba Pérez" folder="geom2eso">
- <file src="geom2eso.jclic.zip" />
- <file src="geom2eso.jclic.inst" />
- <shortcut project="geom2eso.jclic.zip" text="Geometría" description="" icon="" />
-</JClicInstall>
-

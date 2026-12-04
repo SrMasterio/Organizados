@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="Estimulación del lenguaje" authors="José Pedro Roda Martínez" folder="estimlen">
- <file src="estimlen.jclic.zip" />
- <file src="estimlen.jclic.inst" />
- <shortcut project="estimlen.jclic.zip" text="Estimulación del lenguje" description="" icon="" />
-</JClicInstall>
-

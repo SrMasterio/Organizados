@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="La familia del 100" authors="María Eugenia Núñez" folder="fam100">
- <file src="fam100.jclic.zip" />
- <file src="fam100.jclic.inst" />
- <shortcut project="fam100.jclic.zip" text="La familia del 100" description="" icon="" />
-</JClicInstall>
-

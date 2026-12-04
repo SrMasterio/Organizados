@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="El repasón" authors="Benito García Peinado" folder="cultgene">
- <file src="cultgene.jclic.zip" />
- <file src="cultgene.jclic.inst" />
- <shortcut project="cultgene.jclic.zip" text="El repasón" description="" icon="" />
-</JClicInstall>
-

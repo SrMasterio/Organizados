@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="Sumas" authors="Virgilio Pedraz Hernández" folder="sumas">
- <file src="sumas.jclic.zip" />
- <file src="sumas.jclic.inst" />
- <file src="sumas.ico.gif" />
- <shortcut project="sumas.jclic.zip" text="Sumas" description="" icon="sumas.ico.gif" />
-</JClicInstall>
-

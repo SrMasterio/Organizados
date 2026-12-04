@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="Aprendiendo las operaciones de suma y resta" authors="Carlos Toro" folder="jclic">
- <file src="sumasre2.jclic.zip" />
- <file src="sumasre2.jclic.inst" />
- <shortcut project="sumasre2.jclic.zip" text="Aprendiendo la operaciones de suma y resta" description="" icon="" />
-</JClicInstall>
-

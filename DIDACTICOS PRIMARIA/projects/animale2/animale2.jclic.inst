@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="Aprende los animales" authors="Teresa López Vicente" folder="animale2">
- <file src="animale2.jclic.zip" />
- <file src="animale2.jclic.inst" />
- <shortcut project="animale2.jclic.zip" text="Aprende los animales" description="" icon="" />
-</JClicInstall>
-

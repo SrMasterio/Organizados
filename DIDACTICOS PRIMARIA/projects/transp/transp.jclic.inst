@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<JClicInstall title="Los medios de transporte" authors="Teresa Pérez Fracés" folder="transp">
- <file src="transp.jclic.zip" />
- <file src="transp.jclic.inst" />
- <shortcut project="transp.jclic.zip" text="Los medios de transporte" description="" icon="" />
-</JClicInstall>
-
